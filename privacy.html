@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — FormForge QA</title>
+  <meta name="description" content="Chrome Web Store compliant Privacy Policy for FormForge QA. 100% local execution, chrome.storage.local persistence, minimal MV3 permissions, zero tracking.">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <img class="brand__icon" src="icon.png" alt="FormForge QA icon" width="32" height="32">
+        <span>FormForge QA</span>
+        <span class="brand__tag">MV3</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a class="btn btn--primary btn--sm" href="https://buy.polar.sh/polar_cl_vz2gMUahoRqdGs4CDaAV5htaz2AIX3j1IN6W72Lyhko" target="_blank" rel="noopener noreferrer">Upgrade to Pro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="legal-hero">
+      <div class="container container--prose">
+        <span class="section__kicker">Legal &amp; Data Practices</span>
+        <h1>Privacy Policy</h1>
+        <div class="legal-meta">
+          <span><strong>Product:</strong> FormForge QA Browser Extension</span>
+          <span><strong>Effective Date:</strong> December 2026</span>
+          <span><strong>Contact:</strong> <a href="mailto:andresalejandre94@gmail.com">andresalejandre94@gmail.com</a></span>
+        </div>
+      </div>
+    </section>
+
+    <article class="container container--prose prose">
+      <div class="callout-box">
+        <p>
+          <strong>Summary:</strong> FormForge QA runs <strong>100% locally</strong> in your browser. Saved form profiles and extension settings are stored exclusively in <code>chrome.storage.local</code>. FormForge QA never collects, tracks, sells, or transmits page content, form inputs, screenshots, console logs, or browsing history to any external server.
+        </p>
+      </div>
+
+      <h2>1. Local-First Execution &amp; Data Storage</h2>
+      <p>
+        FormForge QA is designed as a privacy-first Manifest V3 extension for Chrome, Microsoft Edge, and Firefox. All core operations&mdash;Smart Form Auto-Filling, Clear Form, Custom Form Profile capture and replay, JSON profile import/export, Edge-Case Fuzzing, and Bug Snapshot generation&mdash;execute locally inside your browser when you explicitly trigger them from the extension popup.
+      </p>
+      <ul>
+        <li><strong>Local Storage Only:</strong> Saved form profiles, user preferences, and optional license activation state are stored strictly on your device using <code>chrome.storage.local</code>.</li>
+        <li><strong>No Page Data Transmission:</strong> Form values, DOM structure, captured visible-tab screenshots, page URLs, viewport metadata, and console error outputs are processed locally in memory and are never uploaded to FormForge QA servers or any third party.</li>
+        <li><strong>No Analytics or Tracking:</strong> FormForge QA does not include telemetry, analytics SDKs, advertising trackers, or background scraping scripts.</li>
+      </ul>
+
+      <h2>2. Browser Permissions Explained</h2>
+      <p>
+        FormForge QA adheres to the principle of least privilege and requests <strong>only three</strong> Manifest V3 permissions. It does <strong>not</strong> request <code>&lt;all_urls&gt;</code>, broad host permissions, or the <code>tabs</code> permission.
+      </p>
+      <ul>
+        <li>
+          <code>activeTab</code> &mdash; Grants temporary, user-initiated access to the currently active tab strictly when you interact with the extension popup. This permission is used to fill or clear forms, capture/replay profiles, and capture a visible-tab screenshot when you click Capture Bug Snapshot.
+        </li>
+        <li>
+          <code>scripting</code> &mdash; Enables on-demand script injection into the active tab only when you trigger a fill, clear, capture, replay, fuzz, or bug snapshot action. FormForge QA does not run persistent always-on content scripts across websites.
+        </li>
+        <li>
+          <code>storage</code> &mdash; Allows the extension to save your custom form profiles, local settings, and optional Pro license status locally in <code>chrome.storage.local</code>.
+        </li>
+      </ul>
+
+      <h2>3. Optional Pro License Network Requests</h2>
+      <p>
+        If you use the Free tier of FormForge QA, the extension makes <strong>zero</strong> outbound network requests.
+      </p>
+      <p>
+        If you choose to purchase and activate an optional FormForge QA Pro license, the <strong>only</strong> outbound network request made by the extension is to <code>https://api.polar.sh</code> (Polar Software, Inc.) solely to activate, periodically validate, or deactivate your Pro license key.
+      </p>
+      <ul>
+        <li>These requests transmit only the licensing parameters required by Polar (such as your license key, public organization identifier, and an activation label/instance identifier).</li>
+        <li>No webpage content, form inputs, saved profiles, screenshots, or browsing history are ever included in license requests.</li>
+        <li>Payment processing, invoicing, tax handling, and subscription management are handled directly by Polar Software, Inc. as Merchant of Record under <a href="https://polar.sh/legal/privacy" target="_blank" rel="noopener noreferrer">Polar&rsquo;s Privacy Policy</a>.</li>
+      </ul>
+
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <p>
+        Because all FormForge QA data is stored locally on your device in <code>chrome.storage.local</code>, you have full control over it at all times:
+      </p>
+      <ul>
+        <li>You can delete individual saved profiles or deactivate a stored license key directly inside the extension UI.</li>
+        <li>Uninstalling FormForge QA from your browser immediately removes all locally stored extension data.</li>
+      </ul>
+
+      <h2>5. Chrome Web Store Limited Use Compliance</h2>
+      <p>
+        FormForge QA&rsquo;s use of browser APIs and locally processed data strictly adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements. We do not sell user data, transfer user data to third parties, or use user data for advertising, profiling, or creditworthiness.
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        If we update this Privacy Policy to reflect product or legal changes, we will post the revised policy on this page with an updated effective date.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or FormForge QA&rsquo;s data practices, please contact us at <a href="mailto:andresalejandre94@gmail.com">andresalejandre94@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>&copy; 2026 FormForge QA.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:andresalejandre94@gmail.com">andresalejandre94@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

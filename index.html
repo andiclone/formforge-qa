@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FormForge QA — Smart Form Auto-Filler &amp; One-Click Bug Snapshot</title>
+  <meta name="description" content="FormForge QA is a privacy-first Manifest V3 browser extension for Chrome, Edge, and Firefox with Smart Form Auto-Filling, Saved Profiles, Edge-Case Fuzzing, and One-Click Bug Snapshots.">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <img class="brand__icon" src="icon.png" alt="FormForge QA icon" width="32" height="32">
+        <span>FormForge QA</span>
+        <span class="brand__tag">MV3</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#privacy">Privacy</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a class="btn btn--primary btn--sm" href="https://buy.polar.sh/polar_cl_vz2gMUahoRqdGs4CDaAV5htaz2AIX3j1IN6W72Lyhko" target="_blank" rel="noopener noreferrer">Upgrade to Pro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            100% Local Execution &middot; Zero Telemetry
+          </div>
+          <h1>Smart Form Auto-Filler &amp; One-Click Bug Snapshot for Chrome, Edge, and Firefox</h1>
+          <p class="hero__lead">
+            <strong>FormForge QA</strong> is a lightweight Manifest V3 browser extension built for QA engineers and developers. Populate complex React, Vue, and Angular forms in one click, replay saved test profiles, stress-test inputs with edge-case fuzzers, and export copy-ready Markdown bug tickets.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="https://buy.polar.sh/polar_cl_vz2gMUahoRqdGs4CDaAV5htaz2AIX3j1IN6W72Lyhko" target="_blank" rel="noopener noreferrer">
+              Upgrade to Pro
+            </a>
+            <a class="btn btn--secondary" href="#pricing">Compare Free vs. Pro</a>
+          </div>
+          <div class="browser-pills" aria-label="Supported browsers and capabilities">
+            <span class="pill">Chrome (MV3)</span>
+            <span class="pill">Microsoft Edge (MV3)</span>
+            <span class="pill">Firefox (MV3)</span>
+            <span class="pill">React / Vue / Angular Safe</span>
+          </div>
+        </div>
+
+        <!-- Popup UI Preview -->
+        <aside class="popup-preview" aria-label="FormForge QA popup preview">
+          <div class="popup-preview__header">
+            <div class="popup-preview__brand">
+              <img src="icon.png" alt="" width="24" height="24">
+              <span>FormForge QA</span>
+            </div>
+            <span class="badge-pro">PRO</span>
+          </div>
+          <div class="popup-preview__tabs" role="presentation">
+            <div class="popup-tab popup-tab--active">Fill</div>
+            <div class="popup-tab">Profiles</div>
+            <div class="popup-tab">Fuzz</div>
+            <div class="popup-tab">Bug</div>
+          </div>
+          <div class="popup-preview__body">
+            <div class="mock-action mock-action--primary">
+              <span>Smart Fill Form</span>
+              <span>&#9889; 14 fields</span>
+            </div>
+            <div class="mock-action mock-action--subtle">
+              <span>Replay: Checkout QA Profile</span>
+              <span>Local</span>
+            </div>
+            <div class="mock-terminal">
+              <div class="mock-terminal__title">Bug Snapshot &middot; Jira / GitHub / Linear</div>
+<pre><span class="tok-head">## Bug Report — Checkout Validation</span>
+<span class="tok-key">- URL:</span> https://staging.app.local/checkout
+<span class="tok-key">- Viewport:</span> 1440x900 (2x DPR)
+<span class="tok-key">- Screenshot:</span> attached (PNG)
+<span class="tok-err">- Console Error:</span> TypeError: Cannot read 'zip'</pre>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__kicker">Built for Real QA Workflows</span>
+          <h2 class="section__title">Everything you need to test forms and report bugs faster</h2>
+          <p class="section__subtitle">
+            Every action runs strictly on demand when you click in the popup&mdash;no background scrapers, no brittle site-specific selectors, and no third-party data APIs.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <!-- Smart Fill -->
+          <article class="card">
+            <div class="card__top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2L12 3z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>
+              </div>
+              <span class="tier-tag">Free &amp; Pro</span>
+            </div>
+            <h3>Smart Fill &amp; Clear Form</h3>
+            <p>
+              Detects identity, contact, address, date, number, password, select, checkbox, radio, and textarea controls using standard DOM semantics and built-in local data generators.
+            </p>
+            <ul class="check-list">
+              <li>Uses native DOM property setters and dispatches real bubbling <code>input</code>, <code>change</code>, and <code>blur</code> events for React, Vue, and Angular.</li>
+              <li>Respects <code>min</code>, <code>max</code>, <code>step</code>, and skips disabled, readonly, or hidden inputs.</li>
+              <li>Includes one-click <strong>Clear Form</strong> to reset interactive fields cleanly.</li>
+            </ul>
+          </article>
+
+          <!-- Saved Profiles -->
+          <article class="card">
+            <div class="card__top">
+              <div class="icon-box icon-box--emerald" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              <span class="tier-tag">2 Free &middot; Unlimited Pro</span>
+            </div>
+            <h3>Saved Custom Form Profiles</h3>
+            <p>
+              Capture filled form states from the active tab into named local profiles and replay them across staging, preview, and production-like environments.
+            </p>
+            <ul class="check-list">
+              <li>Matches fields by <code>name</code>, <code>id</code>, <code>autocomplete</code>, <code>type</code>, and label text.</li>
+              <li>Rename, replay, or delete profiles anytime inside <code>chrome.storage.local</code>.</li>
+              <li><strong>Pro:</strong> Unlimited profiles plus versioned Team JSON Import/Export for sharing test personas.</li>
+            </ul>
+          </article>
+
+          <!-- Edge-Case Fuzzing -->
+          <article class="card">
+            <div class="card__top">
+              <div class="icon-box icon-box--amber" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+              </div>
+              <span class="tier-tag tier-tag--pro">Pro</span>
+            </div>
+            <h3>One-Click Edge-Case Fuzzing</h3>
+            <p>
+              Stress-test client and server validation rules with targeted negative-testing presets applied directly across active-tab form fields.
+            </p>
+            <ul class="check-list">
+              <li><strong>Max Length &amp; Boundaries:</strong> Exact <code>maxlength</code> limits, long strings, and numeric min/max extremes.</li>
+              <li><strong>Unicode &amp; Special Chars:</strong> Diacritics, RTL text, CJK characters, zero-width spaces, and multi-byte emojis.</li>
+              <li><strong>XSS / SQL &amp; Invalid Formats:</strong> Escaping verification strings plus malformed email and phone payloads for authorized testing.</li>
+            </ul>
+          </article>
+
+          <!-- Bug Snapshots -->
+          <article class="card">
+            <div class="card__top">
+              <div class="icon-box icon-box--rose" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M8 4v2"/><path d="M16 4v2"/></svg>
+              </div>
+              <span class="tier-tag">3 Free &middot; Unlimited Pro</span>
+            </div>
+            <h3>One-Click Bug Snapshots</h3>
+            <p>
+              Capture complete diagnostic context from the active tab without switching tools or manually copying browser specs.
+            </p>
+            <ul class="check-list">
+              <li>Captures the visible tab PNG screenshot, URL, page title, viewport dimensions, device pixel ratio, and browser user agent.</li>
+              <li>Collects captured page console errors and uncaught exceptions from the active tab.</li>
+              <li>Generates a copy-ready <strong>Markdown ticket formatted for Jira, GitHub Issues, and Linear</strong>, plus one-click screenshot download.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__kicker">Transparent Pricing</span>
+          <h2 class="section__title">Start free, upgrade when your QA workflow needs Pro</h2>
+          <p class="section__subtitle">
+            No account creation required to use FormForge QA. Pro licenses are billed via Polar Software, Inc., include 3 device activations, and support self-serve cancellation anytime.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Free Plan -->
+          <div class="pricing-card">
+            <div class="pricing-card__head">
+              <h3 class="pricing-card__name">Free</h3>
+              <span class="tier-tag">Local Forever</span>
+            </div>
+            <div class="price-row">
+              <span class="price-amount">$0</span>
+              <span class="price-period">/ forever</span>
+            </div>
+            <p class="pricing-card__desc">
+              Essential daily form auto-filling and local profile replay with zero sign-up.
+            </p>
+            <ul class="check-list">
+              <li>Unlimited One-Click Smart Fill Form &amp; Clear Form</li>
+              <li>Framework-safe DOM events (React, Vue, Angular, vanilla)</li>
+              <li>Up to 2 Saved Custom Form Profiles</li>
+              <li>3 One-Click Bug Snapshots (Screenshot + Markdown)</li>
+              <li>100% local execution &amp; <code>chrome.storage.local</code> persistence</li>
+            </ul>
+            <div class="pricing-card__footer">
+              <a class="btn btn--secondary btn--block" href="#features">Explore Included Features</a>
+              <p class="pricing-note">Works offline on Chrome, Edge, and Firefox.</p>
+            </div>
+          </div>
+
+          <!-- Pro Plan -->
+          <div class="pricing-card pricing-card--pro">
+            <div class="pricing-card__head">
+              <h3 class="pricing-card__name">Pro</h3>
+              <span class="badge-pro">3 Device Activations</span>
+            </div>
+            <div class="price-row">
+              <span class="price-amount">$10</span>
+              <span class="price-period">/ month</span>
+            </div>
+            <div class="price-alt">or $79 / year (save 34%)</div>
+            <p class="pricing-card__desc">
+              Full QA toolkit with unlimited profiles, team JSON sharing, edge-case fuzzing, and unlimited bug snapshots.
+            </p>
+            <ul class="check-list">
+              <li>Everything in Free, with all limits removed</li>
+              <li>Unlimited Saved Profiles + Team JSON Import/Export</li>
+              <li>All 4 Edge-Case Fuzzing Presets (Boundary, Unicode/Emoji, XSS/SQL, Invalid Formats)</li>
+              <li>Unlimited One-Click Bug Snapshots (Jira, GitHub Issues &amp; Linear Markdown)</li>
+              <li>Activate on up to <strong>3 devices</strong> with one license key</li>
+              <li>Self-serve subscription management &amp; cancellation via Polar Customer Portal</li>
+            </ul>
+            <div class="pricing-card__footer">
+              <a class="btn btn--primary btn--block" href="https://buy.polar.sh/polar_cl_vz2gMUahoRqdGs4CDaAV5htaz2AIX3j1IN6W72Lyhko" target="_blank" rel="noopener noreferrer">
+                Upgrade to Pro
+              </a>
+              <p class="pricing-note">Instant license key delivery &middot; Billing &amp; taxes handled by Polar.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Detailed Comparison Table -->
+        <div class="table-wrap" role="region" aria-label="Free versus Pro feature comparison">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col">Free ($0)</th>
+                <th scope="col">Pro ($10/mo or $79/yr)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Smart Fill Form &amp; Clear Form</td>
+                <td>Unlimited</td>
+                <td class="pro-cell">Unlimited</td>
+              </tr>
+              <tr>
+                <td>Saved Custom Form Profiles</td>
+                <td class="muted-cell">Up to 2 profiles</td>
+                <td class="pro-cell">Unlimited</td>
+              </tr>
+              <tr>
+                <td>Team JSON Profile Import / Export</td>
+                <td class="muted-cell">&mdash;</td>
+                <td class="pro-cell">Included</td>
+              </tr>
+              <tr>
+                <td>Edge-Case Fuzzing Presets (4 suites)</td>
+                <td class="muted-cell">&mdash;</td>
+                <td class="pro-cell">Included</td>
+              </tr>
+              <tr>
+                <td>One-Click Bug Snapshots (Jira / GitHub / Linear Markdown)</td>
+                <td class="muted-cell">3 snapshots</td>
+                <td class="pro-cell">Unlimited</td>
+              </tr>
+              <tr>
+                <td>Device Activations</td>
+                <td>Local browser</td>
+                <td class="pro-cell">Up to 3 devices</td>
+              </tr>
+              <tr>
+                <td>Cancellation &amp; Billing Portal</td>
+                <td class="muted-cell">Not required</td>
+                <td class="pro-cell">Self-serve via Polar Customer Portal</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Trust Callout -->
+    <section id="privacy" class="section">
+      <div class="container">
+        <div class="trust-callout">
+          <div>
+            <span class="section__kicker">Privacy-First Architecture</span>
+            <h2>100% local execution, minimal MV3 permissions, zero tracking</h2>
+            <p>
+              FormForge QA never reads your browsing history, never runs always-on content scripts across sites, and never transmits form inputs, page content, or screenshots to external servers. All profiles and settings stay strictly in <code>chrome.storage.local</code>.
+            </p>
+            <p>
+              The only outbound network request the extension ever makes is to <code>https://api.polar.sh</code> if you voluntarily activate or validate an optional Pro license key.
+            </p>
+            <a class="btn btn--secondary btn--sm" href="privacy.html">Read Full Privacy Policy</a>
+          </div>
+
+          <div class="perm-grid" aria-label="Manifest V3 permissions">
+            <div class="perm-item">
+              <div class="perm-item__name">activeTab</div>
+              <div class="perm-item__desc">Temporary access to the current tab only when you click an action in the popup, including visible-tab screenshot capture.</div>
+            </div>
+            <div class="perm-item">
+              <div class="perm-item__name">scripting</div>
+              <div class="perm-item__desc">On-demand script injection to fill, clear, capture, replay, or fuzz forms on the active tab without persistent site-wide scripts.</div>
+            </div>
+            <div class="perm-item">
+              <div class="perm-item__name">storage</div>
+              <div class="perm-item__desc">Local persistence of saved form profiles, extension settings, and optional Pro license state in <code>chrome.storage.local</code>.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>&copy; 2026 FormForge QA. Built for Chrome, Edge, and Firefox.</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:andresalejandre94@gmail.com">Support: andresalejandre94@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
